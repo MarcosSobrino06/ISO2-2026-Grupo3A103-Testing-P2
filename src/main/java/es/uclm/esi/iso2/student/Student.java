@@ -20,7 +20,7 @@ public class Student {
     private double disabilityDegree; // 0 => 0%, 100 => 100%
 
     public Student(double GPA, int familyIncome, double distance2Campus, int nSiblings, double disabilityDegree){
-        validateParameters();
+        validateParameters(GPA, familyIncome, distance2Campus, nSiblings, disabilityDegree);
 
         this.GPA = GPA;
         this.familyIncome = familyIncome;
@@ -89,31 +89,31 @@ public class Student {
         return GPA >= 5 && familyIncome < 15000 && nSiblings >= 3;
     }
 
-    private void validateParameters() throws IllegalArgumentException{
-        validateGPA();
-        validateFamilyIncome();
-        validateDistance2Campus();
-        validateNSiblings();
-        validateDisabilityDegree();
+    private void validateParameters(double GPA, int familyIncome, double distance2Campus, int nSiblings, double disabilityDegree) throws IllegalArgumentException{
+        validateGPA(GPA);
+        validateFamilyIncome(familyIncome);
+        validateDistance2Campus(distance2Campus);
+        validateNSiblings(nSiblings);
+        validateDisabilityDegree(disabilityDegree);
     }
 
-    private void validateGPA() throws IllegalArgumentException{
+    private void validateGPA(double GPA) throws IllegalArgumentException{
         if(GPA < 0 || GPA > 10) throw new IllegalArgumentException("GPA must be between 0 and 10");
     }
 
-    private void validateFamilyIncome() throws IllegalArgumentException{
+    private void validateFamilyIncome(int familyIncome) throws IllegalArgumentException{
         if(familyIncome < 0) throw new IllegalArgumentException("Family income must be equal or greater than 0");
     }
 
-    private void validateDistance2Campus() throws IllegalArgumentException{
+    private void validateDistance2Campus(double distance2Campus) throws IllegalArgumentException{
         if(distance2Campus < 0) throw new IllegalArgumentException("Distance to the campus income must be equal or greater than 0");
     }
 
-    private void validateNSiblings() throws IllegalArgumentException{
+    private void validateNSiblings(int nSiblings) throws IllegalArgumentException{
         if(nSiblings < 0) throw new IllegalArgumentException("Number of siblings must be equal or greater than 0");
     }
 
-    private void validateDisabilityDegree() throws IllegalArgumentException{
+    private void validateDisabilityDegree(double disabilityDegree) throws IllegalArgumentException{
         if(disabilityDegree < 0 || disabilityDegree > 100) throw new IllegalArgumentException("DisabilityDegree must be between 0 and 100");
     }
 
