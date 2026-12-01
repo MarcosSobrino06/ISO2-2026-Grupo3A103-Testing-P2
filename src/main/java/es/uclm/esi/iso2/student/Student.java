@@ -19,7 +19,7 @@ public class Student {
     private int nSiblings;
     private double disabilityDegree; // 0 => 0%, 100 => 100%
 
-    public Student(double GPA, int familyIncome, double distance2Campus, int nSiblings, double disabilityDegree){
+    public Student(double GPA, int familyIncome, double distance2Campus, int nSiblings, double disabilityDegree) throws IllegalArgumentException{
         validateParameters(GPA, familyIncome, distance2Campus, nSiblings, disabilityDegree);
 
         this.GPA = GPA;

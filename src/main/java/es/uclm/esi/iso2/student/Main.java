@@ -26,8 +26,14 @@ public class Main {
         System.out.printf("%s disabilityDegree: ", student);
         disabilityDegree = sc.nextDouble();
 
-        Student s = new Student(GPA, familyIncome, distance2Campus, nSiblings, disabilityDegree);
-        System.out.println(s.toString());
+        try{
+            Student s = new Student(GPA, familyIncome, distance2Campus, nSiblings, disabilityDegree);
+            System.out.println(s.toString());
+        }
+        catch(IllegalArgumentException e){
+            System.out.println(e.getMessage());
+        }
+        
         sc.close();
     }
 }
