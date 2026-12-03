@@ -98,23 +98,23 @@ public class Student {
     }
 
     public void validateGPA(double GPA) throws IllegalArgumentException{
-        if(Double.isNaN(GPA) || GPA < 0 || GPA > 10) throw new IllegalArgumentException("GPA must be between 0 and 10");
+        if(Double.isNaN(GPA) || GPA < 0 || GPA > 10) throw new IllegalArgumentException("\nGPA must be between 0 and 10!");
     }
 
     public void validateFamilyIncome(int familyIncome) throws IllegalArgumentException{
-        if(familyIncome < 0) throw new IllegalArgumentException("Family income must be equal or greater than 0");
+        if(familyIncome < 0) throw new IllegalArgumentException("\nFamily income must be equal or greater than 0ª");
     }
 
     public void validateDistance2Campus(double distance2Campus) throws IllegalArgumentException{
-        if(Double.isNaN(distance2Campus) || distance2Campus < 0) throw new IllegalArgumentException("Distance to the campus income must be equal or greater than 0");
+        if(Double.isNaN(distance2Campus) || distance2Campus < 0) throw new IllegalArgumentException("\nDistance to the campus income must be equal or greater than 0!");
     }
 
     public void validateNSiblings(int nSiblings) throws IllegalArgumentException{
-        if(nSiblings < 0) throw new IllegalArgumentException("Number of siblings must be equal or greater than 0");
+        if(nSiblings < 0) throw new IllegalArgumentException("\nNumber of siblings must be equal or greater than 0!");
     }
 
     public void validateDisabilityDegree(double disabilityDegree) throws IllegalArgumentException{
-        if(Double.isNaN(disabilityDegree) || disabilityDegree < 0 || disabilityDegree > 100) throw new IllegalArgumentException("DisabilityDegree must be between 0 and 100");
+        if(Double.isNaN(disabilityDegree) || disabilityDegree < 0 || disabilityDegree > 100) throw new IllegalArgumentException("\nDisabilityDegree must be between 0 and 100!");
     }
 
     public String toString(){
